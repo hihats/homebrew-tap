@@ -26,3 +26,12 @@ brew update && brew upgrade check-node-versions
 ```
 
 未リリースの変更を試すときは`brew install --HEAD hihats/tap/check-node-versions`。
+
+## 外す
+
+```bash
+brew uninstall check-node-versions
+brew untap hihats/tap
+```
+
+formulaが入ったままだと`brew untap`は「Refusing to untap hihats/tap because it contains the following installed formulae」で拒否されるので、先にuninstallする。untapすると`brew update`でこのtapを取りに行かなくなる。
